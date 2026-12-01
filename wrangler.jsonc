@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.169.1/config-schema.json",
+  "name": "t-slen-oleh",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  // Cloudflare serves the built app (`ng build` writes dist/) and its certificate
+  "routes": [{ "pattern": "oleh.t-slen.com/*", "zone_name": "t-slen.com" }],
+  "assets": { "directory": "dist", "not_found_handling": "single-page-application" }
+}
